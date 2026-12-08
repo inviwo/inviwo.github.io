@@ -11,21 +11,6 @@ no_edit: true
         <h2 class="title text-center">Team</h2>
         <p class="intro text-center">The team currently developing Inviwo</p>
             <div class="row flexme">
-                <div id="dev1" class="item  col">
-                    <div class="profile">
-                        <a class="no_icon" target="_blank" rel="noopener noreferrer" href="https://www.uni-ulm.de/en/in/mi/institute/staff/timo-ropinski/">
-                            <div class="image-container">
-                                <div class="image-overlay"></div>
-                                <img class="img-responsive" src="images/people/timo_ropinski.png" alt="Timo Ropinski" />
-                            </div>
-                            <!--//image-container-->
-                            <h3 class="title">Timo Ropinski</h3>
-                        </a>
-                        <p>Project Initiator and Manager</p>
-                    </div>
-                    <!--//profile-->
-                </div>
-                <!--//item-->
                 <div id="dev2" class="item col">
                     <div class="profile">
                         <a class="no_icon" target="_blank" rel="noopener noreferrer" href="https://liu.se/en/employee/petst55">
@@ -37,21 +22,6 @@ no_edit: true
                             <h3 class="title">Peter Steneteg</h3>
                         </a>
                         <p>Project Manager and <br>Lead Core Developer</p>
-                    </div>
-                    <!--//profile-->
-                </div>
-                <!--//item-->
-                <div id="dev3" class="item col">
-                    <div class="profile">
-                        <a class="no_icon" target="_blank" rel="noopener noreferrer" href="https://liu.se/en/employee/danjo37">
-                            <div class="image-container">
-                                <div class="image-overlay"></div>
-                                <img class="img-responsive" src="images/people/daniel_jonsson.png" alt="Daniel Jönsson" />
-                            </div>
-                            <!--//image-container-->
-                            <h3 class="title">Daniel Jönsson</h3>
-                        </a>
-                        <p>Core Developer</p>
                     </div>
                     <!--//profile-->
                 </div>
@@ -71,62 +41,17 @@ no_edit: true
                     <!--//profile-->
                 </div>
                 <!--//item-->
-                <div id="dev5" class="item col">
+                <div id="dev3" class="item col">
                     <div class="profile">
-                        <a class="no_icon" target="_blank" rel="noopener noreferrer" href="https://liu.se/en/employee/jocja84">
+                        <a class="no_icon" target="_blank" rel="noopener noreferrer" href="https://liu.se/en/employee/danjo37">
                             <div class="image-container">
                                 <div class="image-overlay"></div>
-                                <img class="img-responsive" src="images/people/jochen_jankowai.png" alt="Jochen Jankowai" />
+                                <img class="img-responsive" src="images/people/daniel_jonsson.png" alt="Daniel Jönsson" />
                             </div>
                             <!--//image-container-->
-                            <h3 class="title">Jochen Jankowai</h3>
+                            <h3 class="title">Daniel Jönsson</h3>
                         </a>
                         <p>Core Developer</p>
-                    </div>
-                    <!--//profile-->
-                </div>
-                <!--//item-->
-                <div id="dev6" class="item col">
-                    <div class="profile">
-                        <a class="no_icon" target="_blank" rel="noopener noreferrer" href="https://dominikengel.com">
-                            <div class="image-container">
-                                <div class="image-overlay"></div>
-                                <img class="img-responsive" src="images/people/dominik_engel.png" alt="Dominik Engel" />
-                            </div>
-                            <!--//image-container-->
-                            <h3 class="title">Dominik Engel</h3>
-                        </a>
-                        <p>Core Developer</p>
-                    </div>
-                    <!--//profile-->
-                </div>
-                <!--//item-->
-                <div id="dev7" class="item col">
-                    <div class="profile">
-                        <a class="no_icon" target="_blank" rel="noopener noreferrer" href="https://www.uni-ulm.de/en/in/mi/institute/staff/julian-kreiser/">
-                            <div class="image-container">
-                                <div class="image-overlay"></div>
-                                <img class="img-responsive" src="images/people/julian_kreiser.png" alt="Julian Kreiser" />
-                            </div>
-                            <!--//image-container-->
-                            <h3 class="title">Julian Kreiser</h3>
-                        </a>
-                        <p>Developer</p>
-                    </div>
-                    <!--//profile-->
-                </div>
-                <!--//item-->
-                <div id="dev8" class="item col">
-                    <div class="profile">
-                        <a class="no_icon" target="_blank" rel="noopener noreferrer" href="https://www.kth.se/profile/ankef/">
-                            <div class="image-container">
-                                <div class="image-overlay"></div>
-                                <img class="img-responsive" src="images/people/anke_friederici.png" alt="Anke Friederici" />
-                            </div>
-                            <!--//image-container-->
-                            <h3 class="title">Anke Friederici</h3>
-                        </a>
-                        <p>Developer</p>
                     </div>
                     <!--//profile-->
                 </div>
@@ -140,7 +65,8 @@ no_edit: true
             <div class="clearfix"></div>
             <div class="info text-center">
                 <h4 class="sub-title">Former Developers</h4>
-                <p>Viktor&nbsp;Axelsson, Hans-Christian&nbsp;Helltegen, Alexander&nbsp;Johansson, Mathias&nbsp;Jörg, David&nbsp;Neuscheler, Johan&nbsp;Norén, Andreas&nbsp;Valter, Emanuel&nbsp;Winblad, Erik&nbsp;Sundén, Sathish&nbsp;Kottravel, Tobias&nbsp;Badura, Kaith&nbsp;Menken, Marius&nbsp;Kircher, Robin&nbsp;Skånberg, Rickard&nbsp;Englund</p>
+                <p>Timo&nbsp;Ropinski (project initiator), 
+                Viktor&nbsp;Axelsson, Hans-Christian&nbsp;Helltegen, Alexander&nbsp;Johansson, Mathias&nbsp;Jörg, David&nbsp;Neuscheler, Johan&nbsp;Norén, Andreas&nbsp;Valter, Emanuel&nbsp;Winblad, Erik&nbsp;Sundén, Sathish&nbsp;Kottravel, Tobias&nbsp;Badura, Kaith&nbsp;Menken, Marius&nbsp;Kircher, Robin&nbsp;Skånberg, Rickard&nbsp;Englund, Anke&nbsp;Friederici, Julian&nbsp;Kreiser, Dominik&nbsp;Engel, Jochen&nbsp;Jankowai.</p>
                 <h4 class="sub-title">Acknowledgements</h4>
                 <p>We would like to acknowledge Nadine Richard for transferring the inviwo.org domain and the graphic designer Sophie Gudmann Knutsson for improving the Inviwo logo.</p>
             </div>
